@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.aliuynk/eaa-wcag-auditor-mcp",
+  "title": "EU EAA, BFSG & WCAG 2.2 Accessibility Auditor",
+  "description": "Audit HTML for WCAG 2.2 AA, EU EAA & German BFSG issues and compute compliant HEX colors.",
+  "version": "1.0.1",
+  "websiteUrl": "https://aliuynk.github.io/accessiaudit/bfsg-shopify-checklist.html",
+  "repository": {
+    "url": "https://github.com/aliuynk/eaa-wcag-auditor-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/aliuynk/eaa-wcag-auditor-mcp/releases/download/v1.0.1/eaa-wcag-auditor-mcp.mcpb",
+      "fileSha256": "7c5a1119b1c526f534c0012dea439619bcf06b7502818b26339c9f31ca45febd",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

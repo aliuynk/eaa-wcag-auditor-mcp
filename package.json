@@ -1,0 +1,27 @@
+{
+  "name": "eaa-wcag-auditor-mcp",
+  "version": "1.0.1",
+  "description": "Zero-dependency MCP server auditing HTML for WCAG 2.2 AA, EU EAA & German BFSG defects with exact HEX contrast solving.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "eaa-wcag-auditor-mcp": "./mcp-server.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aliuynk/eaa-wcag-auditor-mcp.git"
+  },
+  "homepage": "https://aliuynk.github.io/accessiaudit/bfsg-shopify-checklist.html",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "wcag",
+    "accessibility",
+    "eu-eaa",
+    "bfsg",
+    "a11y"
+  ]
+}
