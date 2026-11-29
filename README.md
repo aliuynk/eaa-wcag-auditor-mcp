@@ -1,5 +1,9 @@
 # EAA, BFSG & WCAG 2.2 Accessibility Auditor MCP Server
 
+[![eaa-wcag-auditor-mcp MCP server](https://glama.ai/mcp/servers/aliuynk/eaa-wcag-auditor-mcp/badges/score.svg)](https://glama.ai/mcp/servers/aliuynk/eaa-wcag-auditor-mcp)
+
+**Official MCP Registry:** `io.github.aliuynk/eaa-wcag-auditor-mcp`
+
 Zero-dependency **Model Context Protocol (MCP)** stdio server for auditing HTML storefronts and calculating nearest WCAG 2.2 AA/AAA contrast HEX colors directly inside VS Code, Copilot, Cursor, and Claude Desktop.
 
 - **Chrome Web Store Extension (`AccessiAudit`):** https://chromewebstore.google.com/detail/accessiaudit-wcag-22-eaa/aenkalllhmcjdjofklbahkkpfafajdoo
